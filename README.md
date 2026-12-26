@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2404-most-frequent-even-element](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/2404-most-frequent-even-element) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -133,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/0229-majority-element-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Rishabhbaghel01/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
